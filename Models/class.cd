@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="UcakRezervasyon.Models.Admin">
+    <Position X="4" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Admin.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UcakRezervasyon.Models.Kullanici">
+    <Position X="5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AKIAAAAAACAAAQUBFAAAAAAAAAAAAAAACAAAAAAAAAA=</HashCode>
+      <FileName>Models\Kullanici.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UcakRezervasyon.Models.Koltuk">
+    <Position X="13.75" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAAAAAQCBAEAAAAAAAAAAAAAAAAAAAEAAAAAAg=</HashCode>
+      <FileName>Models\Koltuk.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UcakRezervasyon.Models.Kupon">
+    <Position X="16" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAAAAAAAAQAAAIAEAAAAAAAAIAgAAEAABAAAAAAAAAA=</HashCode>
+      <FileName>Models\Kupon.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UcakRezervasyon.Models.Musteri">
+    <Position X="6.25" Y="4.75" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAgAAAAAAAAQBQAAAAAAAAQAAAAAAAAAgAAAAAAI=</HashCode>
+      <FileName>Models\Musteri.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UcakRezervasyon.Models.Rezervasyon">
+    <Position X="8" Y="0.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAEAAAAAAAAQCAGKAAAAAACEAAAAAAAAAAAEAAAAADg=</HashCode>
+      <FileName>Models\Rezervasyon.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Kullanici" />
+      <Property Name="Ucus" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="UcakRezervasyon.Models.Ucak">
+    <Position X="13.75" Y="1.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>ACAgAAAAAAAAEAAAAAAAAIAAAAAAAAAEAAhAAgACAAA=</HashCode>
+      <FileName>Models\Ucak.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UcakRezervasyon.Models.Ucus">
+    <Position X="11" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ADAQIAAAAACAAAQAAQgAAAAAAACAAAAOAAAEAAAAAAk=</HashCode>
+      <FileName>Models\Ucus.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Rezervasyon" />
+      <Property Name="Ucak" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="UcakRezervasyon.Models.Yolcu">
+    <Position X="15.75" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACIAAAAAAAAAAAAAEAAAAAACAAAAAAAACABAAAAAAAA=</HashCode>
+      <FileName>Models\Yolcu.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
